@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="International Cargo Connections LLC — Dry Van carrier company in Lake Elsinore, CA. Owner Wilson Guzman. USDOT 4453909." />
+<link rel="icon" href="data:," />
+<title>International Cargo Connections LLC — Dry Van Carrier, Lake Elsinore, CA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light dark;
+    --navy:#0c2d48;
+    --navy-deep:#081f33;
+    --ink:#17242f;
+    --body:#3d4c59;
+    --muted:#66788a;
+    --bg:#ffffff;
+    --bg-soft:#f2f5f7;
+    --line:#d9e1e7;
+    --accent:#d95d14;
+    --accent-dark:#b84a0d;
+    --accent-soft:#fdf0e6;
+    --card:#ffffff;
+    --chip-bg:#eef3f6;
+    --header-bg:rgba(255,255,255,.96);
+    --footer-bg:#081f33;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#eef3f6;
+      --body:#c3cfd8;
+      --muted:#93a5b3;
+      --bg:#0a141d;
+      --bg-soft:#0f1f2c;
+      --line:#24394a;
+      --accent:#f07c2e;
+      --accent-dark:#f07c2e;
+      --accent-soft:#2a1c10;
+      --card:#0f1f2c;
+      --chip-bg:#16293a;
+      --header-bg:rgba(10,20,29,.96);
+      --footer-bg:#050d14;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:var(--bg);
+    color:var(--body);
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Barlow Condensed","Barlow",sans-serif;color:var(--ink);line-height:1.08;margin:0;text-transform:uppercase;letter-spacing:.01em}
+  p{margin:0}
+  a{color:var(--accent-dark)}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* Draft bar */
+  .draft-bar{
+    background:var(--accent);
+    color:#fff;
+    text-align:center;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.04em;
+    padding:8px 16px;
+  }
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:var(--header-bg);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-in{display:flex;align-items:center;gap:18px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+  .brand-mark{
+    width:44px;height:44px;flex:0 0 44px;
+    background:var(--navy);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:19px;letter-spacing:.03em;
+    border-radius:6px;
+  }
+  @media (prefers-color-scheme: dark){ .brand-mark{background:#174a73} }
+  .brand-text{line-height:1.15}
+  .brand-text strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:19px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.02em}
+  .brand-text span{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
+  nav.main a{
+    color:var(--ink);text-decoration:none;font-weight:600;font-size:15.5px;
+    padding:10px 13px;border-radius:6px;min-height:44px;display:inline-flex;align-items:center;
+  }
+  nav.main a:hover{background:var(--chip-bg)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:48px;padding:12px 22px;border-radius:6px;
+    font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;
+    font-family:inherit;
+  }
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{background:var(--accent-dark)}
+  .btn-outline{border:2px solid #fff;color:#fff;background:transparent}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-deep)}
+  .btn-call{margin-left:10px;padding:10px 18px;min-height:44px}
+  .menu-btn{
+    display:none;margin-left:auto;background:none;border:0;cursor:pointer;
+    width:44px;height:44px;border-radius:6px;color:var(--ink);
+    align-items:center;justify-content:center;
+  }
+  .menu-btn svg{width:26px;height:26px}
+
+  /* Hero */
+  .hero{background:var(--navy-deep);color:#dbe6ee}
+  .hero-photo{position:relative}
+  .hero-photo img{width:100%;height:340px;object-fit:cover;object-position:center 62%}
+  .hero-photo::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(to top,rgba(8,31,51,.55),rgba(8,31,51,0) 55%);
+  }
+  .hero-body{padding:44px 0 52px}
+  .hero-tag{
+    display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+    color:#ffd9bd;font-weight:700;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;
+    padding:6px 13px;border-radius:999px;margin-bottom:18px;
+  }
+  .hero h1{color:#fff;font-size:clamp(42px,7.2vw,76px);font-weight:700}
+  .hero h1 .thin{display:block;font-size:.52em;font-weight:600;color:#f5a56b;letter-spacing:.06em}
+  .hero-sub{max-width:640px;font-size:19px;margin-top:16px;color:#c9d8e3}
+  .hero-sub strong{color:#fff}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .hero-ids{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .hero-ids span{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+    border-radius:6px;padding:8px 14px;font-size:14.5px;font-weight:600;color:#e8f0f5;
+  }
+  .hero-ids b{color:#f5a56b;font-weight:700}
+
+  /* Facts strip */
+  .facts{border-bottom:1px solid var(--line);background:var(--bg-soft)}
+  .facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .fact{padding:22px 18px;border-left:1px solid var(--line)}
+  .fact:first-child{border-left:0}
+  .fact b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:30px;color:var(--ink);line-height:1}
+  .fact span{font-size:13.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+
+  /* Sections */
+  section.block{padding:68px 0}
+  section.block.alt{background:var(--bg-soft)}
+  .sec-head{max-width:680px;margin-bottom:34px}
+  .sec-head h2{font-size:clamp(30px,4.4vw,44px);font-weight:700}
+  .sec-head h2::after{content:"";display:block;width:56px;height:4px;background:var(--accent);margin-top:12px;border-radius:2px}
+  .sec-head p{margin-top:14px;font-size:17.5px}
+
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+  .about-copy p + p{margin-top:16px}
+  .about-copy strong{color:var(--ink)}
+  .owner-card{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px;
+  }
+  .owner-card h3{font-size:24px;margin-bottom:4px}
+  .owner-card .role{color:var(--accent-dark);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+  .owner-card p{margin-top:12px;font-size:16px}
+  .owner-lines{margin-top:18px;border-top:1px solid var(--line)}
+  .owner-lines a,.owner-lines div{
+    display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);
+    font-size:15.5px;text-decoration:none;color:var(--body);
+  }
+  .owner-lines a:hover{color:var(--accent-dark)}
+  .owner-lines span{color:var(--muted);font-weight:600}
+  .owner-lines b{color:var(--ink);font-weight:600;text-align:right}
+
+  /* Services */
+  .service-layout{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .service-photo img{border-radius:10px;width:100%;height:100%;object-fit:cover;min-height:300px}
+  .service-main h3{font-size:30px}
+  .service-main > p{margin-top:12px}
+  .cargo-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+  .cargo-list li{
+    display:flex;gap:13px;align-items:flex-start;background:var(--card);
+    border:1px solid var(--line);border-radius:8px;padding:15px 17px;
+  }
+  .cargo-list .tick{
+    flex:0 0 26px;width:26px;height:26px;border-radius:50%;
+    background:var(--accent-soft);color:var(--accent-dark);
+    display:flex;align-items:center;justify-content:center;margin-top:2px;
+  }
+  .cargo-list .tick svg{width:15px;height:15px}
+  .cargo-list b{color:var(--ink);display:block;font-size:16.5px}
+  .cargo-list span{font-size:15px}
+
+  /* Details table */
+  .details-table{
+    width:100%;border-collapse:collapse;background:var(--card);
+    border:1px solid var(--line);border-radius:10px;overflow:hidden;
+  }
+  .details-table th,.details-table td{
+    text-align:left;padding:15px 20px;font-size:16px;border-bottom:1px solid var(--line);vertical-align:top;
+  }
+  .details-table tr:last-child th,.details-table tr:last-child td{border-bottom:0}
+  .details-table th{width:34%;color:var(--muted);font-weight:600;background:var(--bg-soft)}
+  .details-table td{color:var(--ink);font-weight:600}
+  .source-note{margin-top:14px;font-size:14px;color:var(--muted)}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px}
+  .contact-card h3{font-size:25px;margin-bottom:16px}
+  .contact-row{display:flex;gap:15px;padding:14px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+  .contact-row:last-of-type{border-bottom:0}
+  .contact-ico{
+    flex:0 0 44px;width:44px;height:44px;border-radius:8px;
+    background:var(--accent-soft);color:var(--accent-dark);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .contact-ico svg{width:21px;height:21px}
+  .contact-row span{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .contact-row a,.contact-row b{color:var(--ink);font-weight:600;font-size:17.5px;text-decoration:none;overflow-wrap:anywhere}
+  .contact-row a:hover{color:var(--accent-dark)}
+  .contact-row small{display:block;font-size:14.5px;color:var(--body);font-weight:400}
+  .addr-label{
+    display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    background:var(--chip-bg);color:var(--ink);border-radius:4px;padding:3px 9px;margin-bottom:6px;
+  }
+  form.quote{display:grid;gap:14px}
+  form.quote label{font-weight:600;color:var(--ink);font-size:15px;display:grid;gap:6px}
+  form.quote input,form.quote textarea{
+    font:inherit;font-size:16px;color:var(--ink);
+    background:var(--bg);border:1px solid var(--line);border-radius:6px;
+    padding:11px 13px;min-height:48px;width:100%;
+  }
+  form.quote textarea{min-height:110px;resize:vertical}
+  form.quote input:focus,form.quote textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .form-note{font-size:13.5px;color:var(--muted)}
+  .copied{font-size:14px;color:var(--accent-dark);font-weight:600;min-height:20px}
+
+  /* Footer */
+  footer{background:var(--footer-bg);color:#a9bccb;padding:44px 0 34px;font-size:15px}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+  footer .fname{font-family:"Barlow Condensed",sans-serif;font-size:22px;color:#fff;text-transform:uppercase;letter-spacing:.02em}
+  footer a{color:#f5a56b;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .foot-ids{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;color:#7e95a8;font-size:13.5px}
+
+  @media (max-width:880px){
+    .about-grid,.service-layout,.contact-grid{grid-template-columns:1fr}
+    .facts-grid{grid-template-columns:1fr 1fr}
+    .fact{border-top:1px solid var(--line)}
+    .fact:nth-child(-n+2){border-top:0}
+    .fact:nth-child(odd){border-left:0}
+    .hero-photo img{height:230px}
+    section.block{padding:52px 0}
+  }
+  @media (max-width:760px){
+    nav.main{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:var(--header-bg);border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px;
+    }
+    nav.main.open{display:flex}
+    nav.main a{padding:12px 10px}
+    nav.main .btn-call{margin:8px 0 0}
+    .menu-btn{display:inline-flex}
+    .brand-text strong{font-size:16.5px}
+  }
+  /* Pages (3-page site) */
+  .page{display:none}
+  .page.active{display:block}
+  nav.main a.active{background:var(--chip-bg);color:var(--accent-dark)}
+  .page-count{
+    display:inline-block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:10px;
+  }
+  .pager{
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);padding:26px 0 8px;margin-top:10px;
+  }
+  .pager .btn{min-height:46px;padding:10px 20px;font-size:15.5px}
+  .pager .spacer{flex:1}
+
+  /* Photo snaps */
+  .snaps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .snap{margin:0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+  .snap img{width:100%;height:210px;object-fit:cover}
+  .snap figcaption{padding:13px 16px;font-size:15px}
+  .snap figcaption b{display:block;color:var(--ink);font-size:16px}
+  @media (max-width:880px){ .snaps{grid-template-columns:1fr} .snap img{height:230px} }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="draft-bar">DRAFT WEBSITE — FOR REVIEW ONLY · NOT YET PUBLISHED</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#/home" aria-label="International Cargo Connections LLC — home">
+      <span class="brand-mark" aria-hidden="true">ICC</span>
+      <span class="brand-text">
+        <strong>International Cargo Connections LLC</strong>
+        <span>Dry Van Carrier · Lake Elsinore, CA</span>
+      </span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main" id="mainNav" aria-label="Main">
+      <a href="#/home" data-nav="home">Home</a>
+      <a href="#/services" data-nav="services">Services</a>
+      <a href="#/contact" data-nav="contact">Contact</a>
+      <a class="btn btn-accent btn-call" href="tel:+17147472739">Call (714) 747-2739</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ PAGE 1: HOME ============ -->
+  <div class="page" data-page="home">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-photo">
+      <img src="assets/dry-van-hero.png" alt="White semi truck with a dry van trailer on the highway" />
+    </div>
+    <div class="wrap hero-body">
+      <span class="hero-tag">Dry Van Carrier</span>
+      <h1>International Cargo <span class="thin">Connections LLC</span></h1>
+      <p class="hero-sub">An owner-operator Dry Van carrier based in <strong>Lake Elsinore, California</strong>. <strong>We move your shipment across the US</strong> — general freight in an enclosed dry van trailer, so your load stays covered and protected on the road.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-accent" href="tel:+17147472739">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+          (714) 747-2739
+        </a>
+        <a class="btn btn-outline" href="#/contact">Contact Us</a>
+      </div>
+      <div class="hero-ids" aria-label="Federal numbers">
+        <span>USDOT <b>4453909</b></span>
+        <span>MC <b>1724036</b></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FACTS -->
+  <div class="facts" aria-label="Company facts">
+    <div class="wrap facts-grid">
+      <div class="fact"><b>1</b><span>Power Unit</span></div>
+      <div class="fact"><b>4</b><span>Drivers</span></div>
+      <div class="fact"><b>Dry Van</b><span>Main Equipment</span></div>
+      <div class="fact"><b>Lake Elsinore</b><span>Based in California</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>About the Company</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>An owner-operator carrier based in Lake Elsinore, California, with its work focused on Dry Van freight.</p>
+          <p>We move shipments from place to place across the US. On the federal FMCSA record, the cargo is listed as <strong>general freight</strong> and <strong>household goods</strong>. The operation runs with 1 power unit and 4 drivers.</p>
+          <p>If you have a shipment to move, call or email directly — you speak with the owner.</p>
+        </div>
+        <aside class="owner-card" aria-label="Owner details">
+          <span class="role">Owner</span>
+          <h3>Wilson Guzman</h3>
+          <p>Owner-operator, Lake Elsinore, CA.</p>
+          <div class="owner-lines">
+            <a href="tel:+17147472739"><span>Phone</span><b>(714) 747-2739</b></a>
+            <a href="mailto:internationalcargoconnections@gmail.com"><span>Email</span><b>internationalcargoconnections@gmail.com</b></a>
+            <div><span>Location</span><b>Lake Elsinore, CA</b></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- SNAPS -->
+  <section class="block alt" style="padding-top:52px">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>On the Road &amp; at the Dock</h2>
+        <p>How dry van work looks day to day — on the highway, at the warehouse dock, and ready to load.</p>
+      </div>
+      <div class="snaps">
+        <figure class="snap">
+          <img src="assets/dry-van-road.jpg" alt="Dry van semi truck driving on a road lined with trees" loading="lazy" />
+          <figcaption><b>On the Highway</b>Shipments move across the US in an enclosed dry van trailer.</figcaption>
+        </figure>
+        <figure class="snap">
+          <img src="assets/dry-van-dock.jpg" alt="White dry van trailer backed into a warehouse loading dock" loading="lazy" />
+          <figcaption><b>At the Loading Dock</b>Backed in and ready — freight loads straight into the trailer.</figcaption>
+        </figure>
+        <figure class="snap">
+          <img src="assets/dry-van-yard.jpg" alt="Semi truck with a dry van trailer parked at warehouse dock doors" loading="lazy" />
+          <figcaption><b>Ready for Pickup</b>Positioned at the dock doors, set for the next load.</figcaption>
+        </figure>
+      </div>
+      <div class="pager">
+        <span class="page-count">Page 1 of 3 — Home</span>
+        <span class="spacer"></span>
+        <a class="btn btn-navy" href="#/services">Next: Services →</a>
+      </div>
+    </div>
+  </section>
+
+  </div><!-- /page home -->
+
+  <!-- ============ PAGE 2: SERVICES ============ -->
+  <div class="page" data-page="services">
+
+  <!-- SERVICES -->
+  <section class="block alt" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Services</h2>
+        <p>One clear focus: Dry Van freight.</p>
+      </div>
+      <div class="service-layout">
+        <div class="service-photo">
+          <img src="assets/dry-van-road.jpg" alt="Dry van semi truck driving on a road lined with trees" loading="lazy" />
+        </div>
+        <div class="service-main">
+          <h3>Dry Van — General Freight</h3>
+          <p>A dry van is a fully enclosed trailer. Freight loaded inside stays dry, covered, and protected from weather and road dirt from pickup to delivery. It is the standard trailer for boxed, palletized, and packaged goods.</p>
+          <ul class="cargo-list">
+            <li>
+              <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <div><b>General Freight</b><span>Everyday goods and products moved in an enclosed dry van trailer.</span></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <div><b>Household Goods</b><span>Household items, as listed in the cargo on the company's FMCSA record.</span></div>
+            </li>
+            <li>
+              <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <div><b>Load Handling &amp; On-Time Delivery</b><span>Loads are picked up, handled with care, and delivered on time.</span></div>
+            </li>
+          </ul>
+          <p style="margin-top:22px"><span class="addr-label" style="background:var(--accent-soft);color:var(--accent-dark)">Freight Forwarding — Coming Soon</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISPATCHING -->
+  <section class="block" id="dispatching" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Dispatching</h2>
+      </div>
+      <div class="owner-card" style="max-width:760px">
+        <h3>Dispatching by RoadxSolutions</h3>
+        <p>Dispatching is handled by <strong>RoadxSolutions</strong> under an MOU — loads, planning, and day-to-day dispatch work are managed through them, so the truck keeps moving and deliveries stay on schedule.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAILS -->
+  <section class="block" id="details">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Company Details</h2>
+        <p>The company's information as it appears on its federal record.</p>
+      </div>
+      <table class="details-table">
+        <tbody>
+          <tr><th scope="row">Legal Name</th><td>INTERNATIONAL CARGO CONNECTIONS LLC</td></tr>
+          <tr><th scope="row">Equipment Focus</th><td>Dry Van</td></tr>
+          <tr><th scope="row">Power Units</th><td>1</td></tr>
+          <tr><th scope="row">Drivers</th><td>4</td></tr>
+          <tr><th scope="row">Cargo</th><td>General Freight · Household Goods</td></tr>
+        </tbody>
+      </table>
+      <p class="source-note">Details from the FMCSA SAFER record, checked 26 November 2026.</p>
+      <div class="pager">
+        <a class="btn btn-outline" href="#/home" style="border-color:var(--ink);color:var(--ink)">← Back: Home</a>
+        <span class="page-count">Page 2 of 3 — Services</span>
+        <a class="btn btn-navy" href="#/contact">Next: Contact →</a>
+      </div>
+    </div>
+  </section>
+
+  </div><!-- /page services -->
+
+  <!-- ============ PAGE 3: CONTACT ============ -->
+  <div class="page" data-page="contact">
+
+  <!-- CONTACT -->
+  <section class="block alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Contact</h2>
+        <p>Talk directly with the owner.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Wilson Guzman — Owner</h3>
+          <div class="contact-row">
+            <span class="contact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg></span>
+            <div><span>Phone</span><a href="tel:+17147472739">(714) 747-2739</a></div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></span>
+            <div>
+              <span>Email</span>
+              <a href="mailto:internationalcargoconnections@gmail.com">internationalcargoconnections@gmail.com</a>
+              <small><button type="button" id="copyEmail" style="background:none;border:0;padding:6px 0;min-height:36px;font:inherit;font-size:14.5px;font-weight:600;color:var(--accent-dark);cursor:pointer">Copy email address</button> <span class="copied" id="copiedMsg" role="status"></span></small>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+            <div>
+              <span>Addresses</span>
+              <p style="margin-top:8px">
+                <span class="addr-label">Physical Address</span><br />
+                <b>31641 Auto Center Dr, Ste 1B<br />Lake Elsinore, CA 92530</b>
+              </p>
+              <p style="margin-top:14px">
+                <span class="addr-label">Mailing Address</span><br />
+                <b>24465 Payton Dr<br />Lake Elsinore, CA 92532</b>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Send an Email</h3>
+          <form class="quote" id="quoteForm">
+            <label>Your name
+              <input type="text" id="fName" autocomplete="name" placeholder="Full name" />
+            </label>
+            <label>Your phone or email
+              <input type="text" id="fReach" autocomplete="email" placeholder="How Wilson can reach you" />
+            </label>
+            <label>About your shipment
+              <textarea id="fMsg" placeholder="What are you moving, and from where to where?"></textarea>
+            </label>
+            <button class="btn btn-navy" type="submit">Open in Your Email App</button>
+            <p class="form-note">This opens your own email app with the message ready to send to internationalcargoconnections@gmail.com. Nothing is sent until you press send there.</p>
+          </form>
+        </div>
+      </div>
+      <div class="pager">
+        <a class="btn btn-outline" href="#/services" style="border-color:var(--ink);color:var(--ink)">← Back: Services</a>
+        <span class="page-count">Page 3 of 3 — Contact</span>
+        <a class="btn btn-accent" href="tel:+17147472739">Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  </div><!-- /page contact -->
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="fname">International Cargo Connections LLC</div>
+        <div>Dry Van Carrier · Lake Elsinore, California</div>
+      </div>
+      <div>
+        <div><a href="tel:+17147472739">(714) 747-2739</a></div>
+        <div style="margin-top:6px"><a href="mailto:internationalcargoconnections@gmail.com">internationalcargoconnections@gmail.com</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© International Cargo Connections LLC</span>
+      <span><a href="#/home">Home</a> · <a href="#/services">Services</a> · <a href="#/contact">Contact</a></span>
+      <span>Draft website — for review</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    /* 3-page routing: #/home, #/services, #/contact */
+    var pages = document.querySelectorAll('.page');
+    var titles = {
+      home: 'International Cargo Connections LLC — Dry Van Carrier, Lake Elsinore, CA',
+      services: 'Services & Company Details — International Cargo Connections LLC',
+      contact: 'Contact Wilson Guzman — International Cargo Connections LLC'
+    };
+    function currentPage() {
+      var h = (location.hash || '').replace('#/', '').replace('#', '');
+      return titles[h] ? h : 'home';
+    }
+    function showPage() {
+      var p = currentPage();
+      pages.forEach(function (el) {
+        el.classList.toggle('active', el.getAttribute('data-page') === p);
+      });
+      document.querySelectorAll('[data-nav]').forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('data-nav') === p);
+      });
+      document.title = titles[p];
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener('hashchange', showPage);
+    showPage();
+
+    var btn = document.getElementById('menuBtn');
+    var nav = document.getElementById('mainNav');
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        nav.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    var copyBtn = document.getElementById('copyEmail');
+    var copiedMsg = document.getElementById('copiedMsg');
+    copyBtn.addEventListener('click', function () {
+      var email = 'internationalcargoconnections@gmail.com';
+      function done() {
+        copiedMsg.textContent = 'Copied.';
+        setTimeout(function () { copiedMsg.textContent = ''; }, 2500);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = email;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('fName').value.trim();
+      var reach = document.getElementById('fReach').value.trim();
+      var msg = document.getElementById('fMsg').value.trim();
+      var lines = [];
+      if (name) lines.push('Name: ' + name);
+      if (reach) lines.push('Reach me at: ' + reach);
+      if (msg) { lines.push(''); lines.push(msg); }
+      var href = 'mailto:internationalcargoconnections@gmail.com'
+        + '?subject=' + encodeURIComponent('Shipment inquiry — International Cargo Connections LLC')
+        + '&body=' + encodeURIComponent(lines.join('\n'));
+      var a = document.createElement('a');
+      a.href = href;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    });
+  })();
+</script>
+</body>
+</html>
