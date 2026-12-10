@@ -1,0 +1,16 @@
+# Security headers for International Cargo Connections LLC (static site).
+# Served by the Cloudflare static-assets runtime; live response headers were
+# NOT verified (no live URL found) — confirm on the deployed URL after publish.
+#
+# CSP note: this page uses an inline <style> block and an inline <script>
+# block, so a strict CSP (hashes/nonces only) is not applied — it would break
+# the page on any future edit that changes those blocks. The policy below
+# deliberately allows 'unsafe-inline' for script/style (required by the
+# inline blocks) while still locking everything else to same-origin,
+# blocking plugins/objects, and forbidding framing by other sites.
+# A hash-based CSP remains a possible follow-up if the inline blocks freeze.
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'
